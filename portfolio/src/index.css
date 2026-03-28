@@ -1,0 +1,7 @@
+.hover-card {
+  transition: 0.3s;
+}
+
+.hover-card:hover {
+  transform: translateY(-8px);
+}
