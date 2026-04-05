@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "name": "Arunkumar.P",
+      "id": "FyO9rz5NTZU"
+    },
+    {
+      "name": "Ajithkumar.V",
+      "id": "U43RmMTYXzM"
+    },
+    {
+      "name": "Arivu.P",
+      "id": "36qg_O2bPpk"
+    },
+    {
+      "name": "Anand.V",
+      "id": "qtej2wUJIOE"
+    },
+    {
+      "name": "Selvakumar.V",
+      "id": "VBpm2dLmwqM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
